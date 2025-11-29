@@ -1,0 +1,100 @@
+:root{
+    --color1: #023047;
+    --color2: #219ebc;
+    --color3: #8ecae6;
+}
+
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body{
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, sans-serif;
+    background: #f1f1f1;
+}
+
+/* Container */
+.container{
+    background: var(--color2);
+    width: 400px;
+    padding: 25px;
+    border-radius: 15px;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    text-align: center;
+}
+
+/* Form control */
+.form-control{
+    position: relative;
+    margin: 30px 0;
+    width: 100%;
+}
+
+/* Input spacing si label-ka uusan ugu dul dhicin */
+.form-control input{
+    width: 100%;
+    padding: 18px 12px 12px;
+    border: none;
+    background: transparent;
+    border-bottom: 2px solid white;
+    outline: none;
+    color: white;
+    font-size: 17px;
+}
+
+/* Label-ka boos cusub (ka fog input-ka) */
+.form-control label{
+    position: absolute;
+    top: 12px;
+    left: 0;
+    pointer-events: none;
+}
+
+/* LETTER SPANS */
+.form-control label span{
+    display: inline-block;
+    font-size: 16px;
+    color: white;
+    transition: 0.3s ease;
+    transform-origin: left;
+}
+
+/* FLOATING ANIMATION */
+.form-control input:focus + label span,
+.form-control input:not(:placeholder-shown) + label span {
+    transform: translateY(-18px) scale(0.85);
+    color: var(--color3);
+}
+
+/* LETTER-BY-LETTER DELAY */
+.form-control label span {
+    transition-delay: calc(var(--i) * 0.03s);
+}
+
+/* Buttons */
+button{
+    width: 100%;
+    padding: 12px;
+    margin-top: 10px;
+    border: none;
+    border-radius: 8px;
+    background: var(--color1);
+    color: white;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover{
+    background: var(--color3);
+}
+
+button a{
+    text-decoration: none;
+    color: white;
+}
